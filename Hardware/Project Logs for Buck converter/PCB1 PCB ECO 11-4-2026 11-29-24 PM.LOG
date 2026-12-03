@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=S Pin=C1-1
+Removed Pin From Net: NetName=S Pin=R2-1
+Added Pin To Net: NetName=VO Pin=C1-1
+Added Pin To Net: NetName=VO Pin=R2-1

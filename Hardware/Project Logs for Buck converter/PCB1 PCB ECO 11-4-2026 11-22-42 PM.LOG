@@ -1,0 +1,60 @@
+Added Component: Designator=J1(OST_OSTTC020162)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/OSTTC020162/ON/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "On Shore"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "OSTTC020162"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/OSTTC020162/ON/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(OST_OSTTC020162)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/OSTTC020162/ON/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "On Shore"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "OSTTC020162"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/OSTTC020162/ON/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=L1(Inductor 10x12 (200 mils))
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Resistance (DCR)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency - Self Resonant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency - Test"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40�C ~ 125�C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "POWER INDUCTOR 10x12 (200 mils)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PUBLISHER"; Value = "ABBAS BASEREH  2017-3-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Q @ Freq"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ratings"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SCDType"; Value = "source"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "�20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Ferrite Core"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "270�"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=G Pin=Q1-1
+Added Pin To Net: NetName=G Pin=R1-1
+Added Net: Name=G
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Net: Name=GND
+Added Pin To Net: NetName=NetR2_2 Pin=R2-2
+Added Pin To Net: NetName=NetR2_2 Pin=R3-2
+Added Net: Name=NetR2_2
+Added Pin To Net: NetName=S Pin=C1-1
+Added Pin To Net: NetName=S Pin=D1-2
+Added Pin To Net: NetName=S Pin=L1-1
+Added Pin To Net: NetName=S Pin=Q1-3
+Added Pin To Net: NetName=S Pin=R1-2
+Added Pin To Net: NetName=S Pin=R2-1
+Added Net: Name=S
+Added Pin To Net: NetName=VCC Pin=J1-1
+Added Pin To Net: NetName=VCC Pin=Q1-2
+Added Net: Name=VCC
+Added Pin To Net: NetName=VO Pin=J2-1
+Added Pin To Net: NetName=VO Pin=L1-2
+Added Net: Name=VO
+Added Member To Class: ClassName=Sheet1 Member=Component J1 OSTTC020162
+Added Member To Class: ClassName=Sheet1 Member=Component J2 OSTTC020162
+Added Member To Class: ClassName=Sheet1 Member=Component L1 330µH

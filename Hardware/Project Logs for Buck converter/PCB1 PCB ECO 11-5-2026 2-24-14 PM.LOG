@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=C2 NewDesignator=C3
+Added Component: Designator=C2(CAP Ceramic 5mm)
+Add component (AddParameter): Name = "Designer"; Value = "Ali Hafizi"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component C3 100nF

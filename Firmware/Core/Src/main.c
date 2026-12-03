@@ -32,6 +32,14 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 
+#define V_IN 12
+#define V_REF_OUT 5
+#define K_P 28.8
+#define K_I 3767.3
+#define TS        0.001f
+#define MAX_CCR   850
+
+
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -62,22 +70,19 @@ static void MX_TIM1_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-uint16_t i=0;
-uint8_t pi_flag = 0;
+volatile uint16_t i=0;
+volatile uint8_t pi_flag = 0;
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 {
 	
-	if(i<50)
-	{
-		pi_flag = 0;
-		i++;
-	}
-	else if(i==50)
-	{
-		i = 0;
-		pi_flag = 1;
-	}
+if (++i >= 50)
+{
+	i = 0;
+	pi_flag = 1;
 }
+}
+volatile uint16_t ADC_Vo =0;
+volatile float Vo = 0;
 
 /* USER CODE END 0 */
 
@@ -118,12 +123,41 @@ int main(void)
 	HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
 	__HAL_TIM_ENABLE_IT(&htim1, TIM_IT_UPDATE);
 	
+	
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+	float error = 0;
+	float P = 0;
+	float I = 0;
+	float V_control = 0;
   while (1)
   {
+		if(pi_flag == 1)
+		{
+			HAL_ADC_Start(&hadc1);
+			HAL_ADC_PollForConversion(&hadc1, 100);
+			ADC_Vo = HAL_ADC_GetValue(&hadc1);
+    	Vo = (((ADC_Vo)/4095.0)*3.25)*2;
+			error = V_REF_OUT - Vo;
+			P = K_P*error*1;
+			
+			I += (K_I * error * TS);
+			if(I > MAX_CCR)
+				I = MAX_CCR;
+			else if(I < 0)
+				I = 0;
+
+			V_control = P + I;
+			if(V_control > MAX_CCR)
+				V_control = MAX_CCR;
+			else if(V_control < 0)
+				V_control = 0;
+			__HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, (uint16_t)V_control);
+			pi_flag = 0;
+			HAL_ADC_Stop(&hadc1);
+		}
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -199,7 +233,7 @@ static void MX_ADC1_Init(void)
   */
   hadc1.Instance = ADC1;
   hadc1.Init.ScanConvMode = ADC_SCAN_DISABLE;
-  hadc1.Init.ContinuousConvMode = ENABLE;
+  hadc1.Init.ContinuousConvMode = DISABLE;
   hadc1.Init.DiscontinuousConvMode = DISABLE;
   hadc1.Init.ExternalTrigConv = ADC_SOFTWARE_START;
   hadc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
