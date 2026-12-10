@@ -120,6 +120,7 @@ int main(void)
   MX_TIM1_Init();
   /* USER CODE BEGIN 2 */
 	
+	HAL_ADCEx_Calibration_Start(&hadc1);
 	HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
 	__HAL_TIM_ENABLE_IT(&htim1, TIM_IT_UPDATE);
 	
@@ -139,7 +140,7 @@ int main(void)
 			HAL_ADC_Start(&hadc1);
 			HAL_ADC_PollForConversion(&hadc1, 100);
 			ADC_Vo = HAL_ADC_GetValue(&hadc1);
-    	Vo = (((ADC_Vo)/4095.0)*3.25)*2;
+    	Vo = (((ADC_Vo)/4095.0)*3.3)*2;
 			error = V_REF_OUT - Vo;
 			P = K_P*error*1;
 			
