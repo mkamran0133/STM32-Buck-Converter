@@ -1,0 +1,138 @@
+Added Pin To Net: NetName=VO Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=VB Pin=C2-1
+Added Pin To Net: NetName=S Pin=C2-2
+Added Pin To Net: NetName=VB Pin=C3-1
+Added Pin To Net: NetName=S Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C100-1
+Added Pin To Net: NetName=3.3V Pin=C100-2
+Added Pin To Net: NetName=GND Pin=C101-1
+Added Pin To Net: NetName=3.3V Pin=C101-2
+Added Pin To Net: NetName=GND Pin=C102-1
+Added Pin To Net: NetName=GND Pin=C103-1
+Added Pin To Net: NetName=GND Pin=C104-1
+Added Pin To Net: NetName=3.3V Pin=C104-2
+Added Pin To Net: NetName=GND Pin=C105-1
+Added Pin To Net: NetName=3.3V Pin=C105-2
+Added Pin To Net: NetName=GND Pin=C106-1
+Added Pin To Net: NetName=3.3V Pin=C106-2
+Added Pin To Net: NetName=GND Pin=C107-1
+Added Pin To Net: NetName=3.3V Pin=C107-2
+Added Pin To Net: NetName=GND Pin=C108-1
+Added Pin To Net: NetName=3.3V Pin=C108-2
+Added Pin To Net: NetName=GND Pin=C109-1
+Added Pin To Net: NetName=NRST Pin=C109-2
+Added Pin To Net: NetName=GND Pin=C110-1
+Added Pin To Net: NetName=OSC_IN Pin=C110-2
+Added Pin To Net: NetName=GND Pin=C111-1
+Added Pin To Net: NetName=OSC_OUT Pin=C111-2
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=S Pin=D1-2
+Added Pin To Net: NetName=VB Pin=D2-2
+Added Pin To Net: NetName=GND Pin=D3-1
+Added Pin To Net: NetName=S Pin=D3-2
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=VO Pin=J2-1
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=S Pin=L1-1
+Added Pin To Net: NetName=VO Pin=L1-2
+Added Pin To Net: NetName=SWDIO Pin=P100-1
+Added Pin To Net: NetName=SWCLK Pin=P100-2
+Added Pin To Net: NetName=3.3V Pin=P100-3
+Added Pin To Net: NetName=GND Pin=P100-4
+Added Pin To Net: NetName=G Pin=Q1-1
+Added Pin To Net: NetName=S Pin=Q1-3
+Added Pin To Net: NetName=G Pin=R1-1
+Added Pin To Net: NetName=S Pin=R1-2
+Added Pin To Net: NetName=VO Pin=R2-1
+Added Pin To Net: NetName=A0 Pin=R2-2
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Pin To Net: NetName=A0 Pin=R3-2
+Added Pin To Net: NetName=A8 Pin=R4-1
+Added Pin To Net: NetName=GND Pin=R4-2
+Added Pin To Net: NetName=HO Pin=R5-1
+Added Pin To Net: NetName=G Pin=R5-2
+Added Pin To Net: NetName=BOOT0 Pin=R100-1
+Added Pin To Net: NetName=GND Pin=R100-2
+Added Pin To Net: NetName=BOOT1 Pin=R101-1
+Added Pin To Net: NetName=GND Pin=R101-2
+Added Pin To Net: NetName=NRST Pin=R102-1
+Added Pin To Net: NetName=3.3V Pin=R102-2
+Added Pin To Net: NetName=GND Pin=Reg1-1
+Added Pin To Net: NetName=3.3V Pin=Reg1-2
+Added Pin To Net: NetName=3.3V Pin=Reg1-4
+Added Pin To Net: NetName=NRST Pin=RST1-1
+Added Pin To Net: NetName=GND Pin=RST1-2
+Added Pin To Net: NetName=3.3V Pin=U1-1
+Added Pin To Net: NetName=OSC_IN Pin=U1-5
+Added Pin To Net: NetName=OSC_OUT Pin=U1-6
+Added Pin To Net: NetName=NRST Pin=U1-7
+Added Pin To Net: NetName=GND Pin=U1-8
+Added Pin To Net: NetName=3.3V Pin=U1-9
+Added Pin To Net: NetName=A0 Pin=U1-10
+Added Pin To Net: NetName=BOOT1 Pin=U1-20
+Added Pin To Net: NetName=GND Pin=U1-23
+Added Pin To Net: NetName=3.3V Pin=U1-24
+Added Pin To Net: NetName=A8 Pin=U1-29
+Added Pin To Net: NetName=SWDIO Pin=U1-34
+Added Pin To Net: NetName=GND Pin=U1-35
+Added Pin To Net: NetName=3.3V Pin=U1-36
+Added Pin To Net: NetName=SWCLK Pin=U1-37
+Added Pin To Net: NetName=BOOT0 Pin=U1-44
+Added Pin To Net: NetName=GND Pin=U1-47
+Added Pin To Net: NetName=3.3V Pin=U1-48
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=S Pin=U2-5
+Added Pin To Net: NetName=VB Pin=U2-6
+Added Pin To Net: NetName=HO Pin=U2-7
+Added Pin To Net: NetName=3.3V Pin=U2-9
+Added Pin To Net: NetName=A8 Pin=U2-10
+Added Pin To Net: NetName=GND Pin=U2-11
+Added Pin To Net: NetName=GND Pin=U2-12
+Added Pin To Net: NetName=GND Pin=U2-13
+Added Pin To Net: NetName=OSC_OUT Pin=Y100-1
+Added Pin To Net: NetName=OSC_IN Pin=Y100-2
+Added Pin To Net: NetName=12V Pin=C103-2
+Added Pin To Net: NetName=12V Pin=D2-1
+Added Pin To Net: NetName=12V Pin=J1-1
+Added Pin To Net: NetName=12V Pin=Q1-2
+Added Pin To Net: NetName=12V Pin=Reg1-3
+Added Pin To Net: NetName=12V Pin=U2-3
+Added Net: Name=12V
+Added Member To Class: ClassName=Sheet1 Member=Component C1 4.7u
+Added Member To Class: ClassName=Sheet1 Member=Component C2 100nF
+Added Member To Class: ClassName=Sheet1 Member=Component C3 1uF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C100 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C101 10uF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C102 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C103 10uF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C104 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C105 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C106 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C107 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C108 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C109 100nF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C110 20pF
+Added Member To Class: ClassName=U_Sheet2 Member=Component C111 20pF
+Added Member To Class: ClassName=Sheet1 Member=Component D1 DIP Diode
+Added Member To Class: ClassName=Sheet1 Member=Component D2 DIP Diode
+Added Member To Class: ClassName=Sheet1 Member=Component D3 DIP Diode
+Added Member To Class: ClassName=Sheet1 Member=Component J1 OSTTC020162
+Added Member To Class: ClassName=Sheet1 Member=Component J2 OSTTC020162
+Added Member To Class: ClassName=Sheet1 Member=Component L1 330µH
+Added Member To Class: ClassName=U_Sheet2 Member=Component P100 Header 4
+Added Member To Class: ClassName=Sheet1 Member=Component Q1 IRF740
+Added Member To Class: ClassName=Sheet1 Member=Component R1 10K
+Added Member To Class: ClassName=Sheet1 Member=Component R2 10K
+Added Member To Class: ClassName=Sheet1 Member=Component R3 10K
+Added Member To Class: ClassName=Sheet1 Member=Component R4 10K
+Added Member To Class: ClassName=Sheet1 Member=Component R5 22
+Added Member To Class: ClassName=U_Sheet2 Member=Component R100 10K
+Added Member To Class: ClassName=U_Sheet2 Member=Component R101 10K
+Added Member To Class: ClassName=U_Sheet2 Member=Component R102 10K
+Added Member To Class: ClassName=U_Sheet2 Member=Component Reg1 AMS1117-3.3
+Added Member To Class: ClassName=U_Sheet2 Member=Component RST1 TACT 2P
+Added Member To Class: ClassName=U_Sheet2 Member=Component U1 STM32F103C8T6
+Added Member To Class: ClassName=Sheet1 Member=Component U2 IR2110
+Added Member To Class: ClassName=U_Sheet2 Member=Component Y100 4MHz
+Added Room: Name=Sheet1
