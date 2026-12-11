@@ -1,0 +1,17 @@
+Added Component: Designator=D4(LED5MM_GRN)
+Add component (AddParameter): Name = "Data"; Value = "16-12-2016"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Abbas Basereh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part.No"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R6(Axial 0_25 W, 0_4 IN LEAD PITCH)
+Add component (AddParameter): Name = "Data"; Value = "4-1-2017"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Desc."; Value = "RES Axial 0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Abbas Basereh"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VO Pin=D4-1
+Added Pin To Net: NetName=GND Pin=R6-2
+Added Pin To Net: NetName=NetD4_2 Pin=D4-2
+Added Pin To Net: NetName=NetD4_2 Pin=R6-1
+Added Net: Name=NetD4_2
+Added Member To Class: ClassName=Sheet1 Member=Component C4 EEE-FK1E471P
+Added Member To Class: ClassName=Sheet1 Member=Component D4 LED 5MM
+Added Member To Class: ClassName=Sheet1 Member=Component R6 1K
